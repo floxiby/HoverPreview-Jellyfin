@@ -6,7 +6,7 @@
     "description": "Hover cards with metadata, local and remote trailers, and an administrator trailer audit.",
     "owner": "floxiby",
     "category": "General",
-    "imageUrl": "https://raw.githubusercontent.com/floxiby/Hover-Preview---Jellyfin/main/thumb.png",
+    "imageUrl": "https://raw.githubusercontent.com/floxiby/HoverPreview-Jellyfin/main/thumb.png",
     "versions": [
       {
         "version": "1.1.0.0",
